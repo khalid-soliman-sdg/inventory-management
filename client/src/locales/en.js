@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -112,7 +113,12 @@ export default {
     onTimeDelivery: 'On-Time Delivery',
     itemsCount: '{count} items',
     quantity: 'Qty',
+    submittedOrders: 'Submitted Orders',
+    noSubmittedOrders: 'No restocking orders have been submitted yet',
+    leadTimeDays: '{days} days',
     table: {
+      leadTime: 'Lead Time',
+      submittedDate: 'Submitted Date',
       orderNumber: 'Order Number',
       orderId: 'Order ID',
       orderDate: 'Order Date',
@@ -185,6 +191,35 @@ export default {
       change: 'Change',
       trend: 'Trend',
       period: 'Period'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan a restocking order that fits your budget',
+    budget: 'Budget',
+    budgetLabel: 'Restocking budget',
+    recommendedItems: 'Recommended Items',
+    itemsSelected: 'Items Selected',
+    totalCost: 'Total Cost',
+    remaining: 'Remaining Budget',
+    longestLeadTime: 'Longest Lead Time',
+    days: '{n} days',
+    placeOrder: 'Place Order',
+    placing: 'Placing...',
+    orderPlaced: 'Order {id} placed successfully.',
+    viewOrders: 'View orders',
+    nothingFits: 'No items fit within the selected budget.',
+    submitError: 'Failed to place order',
+    table: {
+      sku: 'SKU',
+      itemName: 'Item Name',
+      trend: 'Trend',
+      quantity: 'Quantity',
+      unitCost: 'Unit Cost',
+      lineTotal: 'Line Total',
+      leadTime: 'Lead Time'
     }
   },
 
