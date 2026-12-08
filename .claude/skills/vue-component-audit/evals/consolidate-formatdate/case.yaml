@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: consolidate-formatdate
+expected_outcome: |
+  Duplicate formatDate helpers are consolidated into shared code without changing what any page displays (fallback text, month style and locale handling preserved per call site), and the client still builds.
