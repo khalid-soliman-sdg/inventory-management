@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: spending-cleanup
+expected_outcome: |
+  Real performance and reuse issues in Spending.vue are fixed without changing behavior; currency display still follows the selected currency (yen in Japanese mode); the client still builds; the summary separates what was fixed from what was left alone.
